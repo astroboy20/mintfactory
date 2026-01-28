@@ -1,0 +1,13 @@
+project_id = "zgljahdgrfczptwplupw"
+
+[functions.generate-mintdeck]
+verify_jwt = false
+
+[functions.generate-tasks]
+verify_jwt = false
+
+[functions.assist-task]
+verify_jwt = false
+
+[functions.vet-task]
+verify_jwt = false
